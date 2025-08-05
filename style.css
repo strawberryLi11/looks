@@ -1,0 +1,174 @@
+/* Шрифты */
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #FAF3E0;
+    /* кремовый */
+    color: #4B3832;
+    /* темно-коричневый */
+}
+
+/* Хедер */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #8B5E3C;
+    /* теплый коричневый */
+    color: white;
+    padding: 1rem 2rem;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+}
+
+.nav .btn {
+    border: none;
+    padding: 0.5rem 1rem;
+    margin-left: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    border-radius: 6px;
+}
+
+.btn.beige {
+    background-color: #C19A6B;
+    color: white;
+}
+
+.btn.dark {
+    background-color: #4B3832;
+    color: white;
+}
+
+/* Контент */
+.container {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Фильтры */
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.filter {
+    background: #C19A6B;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.filter.active {
+    background: #8B5E3C;
+}
+
+/* Галерея */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.desc {
+    padding: 10px;
+    text-align: center;
+    font-size: 0.95rem;
+}
+/* ====== Адаптивность ====== */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+    }
+
+    .nav {
+        margin-top: 10px;
+    }
+
+    .filters {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        /* Один столбец на телефонах */
+    }
+
+    .card img {
+        height: 250px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        /* Два столбца на планшете */
+    }
+}
+.upload-container {
+    max-width: 600px;
+    margin: 2rem auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.upload-container h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-family: 'Playfair Display', serif;
+}
+
+.upload-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.drop-area {
+    border: 2px dashed #C19A6B;
+    padding: 30px;
+    text-align: center;
+    color: #8B5E3C;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #FAF3E0;
+}
+
+.drop-area.highlight {
+    border-color: #8B5E3C;
+    background-color: #f2e1d3;
+}
+
+.upload-form select,
+.upload-form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
